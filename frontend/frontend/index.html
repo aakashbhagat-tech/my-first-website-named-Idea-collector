@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Idea Collector - Dynamic & Awesome</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1><i class="fas fa-lightbulb"></i> Idea Collector <i class="fas fa-lightbulb"></i></h1>
+  <nav>
+    <button onclick="showSection('submit')" class="nav-btn active" id="nav-submit"><i class="fas fa-plus"></i> Submit Idea</button>
+    <button onclick="showSection('ideas')" class="nav-btn" id="nav-ideas"><i class="fas fa-list"></i> All Ideas</button>
+    <button onclick="showSection('summary')" class="nav-btn" id="nav-summary"><i class="fas fa-chart-bar"></i> Smart Summary</button>
+  </nav>
+</header>
+
+<main>
+  <section class="section active" id="submit">
+    <div class="card">
+      <h2><i class="fas fa-rocket"></i> Submit Your Brilliant Idea</h2>
+      <form id="ideaForm">
+        <textarea id="ideaText" placeholder="Enter your innovative idea here..." required></textarea>
+        <input id="tags" type="text" placeholder="Tags (e.g., energy, waste, tech)" required>
+        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Submit Idea</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="ideas">
+    <div class="card">
+      <h2><i class="fas fa-brain"></i> All Ideas</h2>
+      <button onclick="loadIdeas()" class="refresh-btn"><i class="fas fa-sync-alt"></i> Refresh Ideas</button>
+      <div id="ideasList" class="grid-container"></div>
+    </div>
+  </section>
+
+  <section class="section" id="summary">
+    <div class="card">
+      <h2><i class="fas fa-chart-pie"></i> Smart Summary Dashboard</h2>
+      <button onclick="loadSummary()" class="refresh-btn"><i class="fas fa-chart-line"></i> View Summary</button>
+      <div id="summaryList" class="grid-container"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Idea Collector. Built with <i class="fas fa-heart"></i> for innovation.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
